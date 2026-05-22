@@ -23,7 +23,7 @@ jobs:
         run: |
           # Menggunakan format repo/Image_Name
           # Ganti 'username_anda' dengan username Docker Hub asli anda
-          DOCKER_REPO="username/app"
+          DOCKER_REPO="bintanggilangkasa/app"
 
           docker build - $DOCKER_REPO:latest .
           docker push $DOCKER_REPO:latest
