@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: job
+metadata:
+  name: app-job
+spec:
+  template:
+    spec:
+      container:
+        - name: app
+          # Ganti dengan nama repository Docker Hub anda nanti setelah di-
+          image: username/app-job:v.1.1
+          env:
+            - name: DATA_NILAI
+              value: "85,90,78,92,88"
+      restartPolicy: Never
+  backoffLimit: 2

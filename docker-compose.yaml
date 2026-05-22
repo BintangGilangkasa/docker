@@ -5,7 +5,7 @@ services:
     build: .
     environment:
       container_name: "app"
-      DATA_NILAI: "85, 90, 78, 92, 88, 100"
+      DATA_NILAI: "85, 90, 78, 92, 88"
     volumes:
       - .:/app/output
     command: python app.py
